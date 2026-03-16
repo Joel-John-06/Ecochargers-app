@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Wireless Charging</title>
+
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#00ffc8">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="dark">
+
+<h2>Wireless Charging Active</h2>
+
+<div class="battery-circle">
+
+<svg width="200" height="200">
+
+<circle cx="100" cy="100" r="80" stroke="#333" stroke-width="10" fill="none"/>
+
+<circle id="progress"
+cx="100"
+cy="100"
+r="80"
+stroke="#00ffc8"
+stroke-width="10"
+fill="none"
+stroke-dasharray="502"
+stroke-dashoffset="350"/>
+
+</svg>
+
+<div class="battery-text">
+<span id="battery">40</span>%
+</div>
+
+</div>
+
+<div class="station">
+
+<p>Voltage: 380 V</p>
+<p>Current: 18 A</p>
+<p>Temperature: 32 °C</p>
+
+<p>Energy Used: <span id="energy">0</span> kWh</p>
+<p>Cost: ₹ <span id="cost">0</span></p>
+
+</div>
+
+<canvas id="graph" width="350" height="200"></canvas>
+
+<button onclick="startCharging()">Start Charging</button>
+
+<div id="alertBox">⚡ Charging Complete</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Charging Analysis</title>
+
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#00ffc8">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="dark">
+
+<h2>Charging Session Analysis</h2>
+
+<div class="station">
+
+<p>Total Energy Used: <span id="totalEnergy"></span> kWh</p>
+
+<p>Total Charging Cost: ₹ <span id="totalCost"></span></p>
+
+<p>Charging Time: <span id="totalTime"></span> min</p>
+
+<p>Average Power: 6.5 kW</p>
+
+<p>Estimated Mileage: 300 km</p>
+
+</div>
+
+<script>
+
+document.getElementById("totalEnergy").innerText = localStorage.getItem("energy")
+document.getElementById("totalCost").innerText = localStorage.getItem("cost")
+document.getElementById("totalTime").innerText = localStorage.getItem("time")
+
+</script>
+
+</body>
+</html>
